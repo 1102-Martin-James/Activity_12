@@ -1,0 +1,4 @@
+Compare your code to the code you wrote in Week 3 (with a different partner).
+How is it different? 
+
+For one member of the team the code for this week is more object oriented when compared to week 3. Majority of the function were written direct into main. For The other team mate the code is similar in function but  does not make use of the same built in python methods as the week 3 code due to lack of familiarity.
